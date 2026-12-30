@@ -1,0 +1,27 @@
+<header>
+    <section class="logo_header">
+        <img src="logo_en_tete.webp" alt="Logo Beauté Glam">
+    </section>
+    <section class="navigation">
+        <nav>
+            <a routerLink="/">Accueil</a>
+            <a routerLink="/soins">Soins</a>
+            <a routerLink="/onglerie">Onglerie</a>
+            <a routerLink="/epilations">Épilations</a>
+            <a routerLink="/beaute">Beauté</a>
+            <a routerLink="/rdv">Prendre RDV</a>
+            <a routerLink="/about">À propos</a>
+        </nav>
+        <div class="profil_management">
+            @if(!utilisateurActuel()) {
+            <a routerLink="/login">Se connecter</a>
+            <a routerLink="/signup">S'inscrire</a>
+            }
+
+            @else {
+                <p>Boujour, {{utilisateurActuel()?.prenom}}</p>
+                <button type="button" (click)="logOut()">Déconnexion</button>
+            }
+        </div>
+    </section>
+</header>

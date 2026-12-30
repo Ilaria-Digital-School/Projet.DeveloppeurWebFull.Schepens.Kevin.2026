@@ -1,0 +1,111 @@
+header {
+    background-color: rgb(199, 73, 136);
+    color: rgb(239, 239, 239);
+    margin: auto;
+    text-align: center;
+
+    height: 310px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.logo_header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo_header img {
+    width: 256px;
+    border-radius: 50%;
+
+}
+
+.navigation {
+    display: flex;
+    flex-direction: row;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+nav {
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-align: left;
+}
+
+.profil_management {
+    width: 20%;
+    min-width: 147px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.profil_management a {
+    text-align: end;
+}
+
+a {
+    margin: 0px 10px;
+    color: rgb(239, 239, 239);
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: large;
+}
+
+a:hover {
+    font-weight: bolder;
+    text-decoration: underline;
+    color: white;
+    background-color: rgb(116, 43, 79);
+}
+
+@media (max-width: 500px) {
+    header {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .logo_header img{
+        width: 192px;
+    }
+    
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        
+    }
+
+    nav, .profil_management {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        justify-content: flex-end;
+        align-items: flex-start;
+        align-content: flex-start;
+    }
+
+    a {
+        font-size: medium;
+        padding: 5px 10px;
+    }
+
+    .profil_management {
+        align-items: flex-end;
+        align-content: flex-end;
+    }
+}

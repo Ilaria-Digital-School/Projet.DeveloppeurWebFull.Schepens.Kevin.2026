@@ -1,0 +1,19 @@
+{
+  "utilisateurs": [
+    {
+      "nom": "Bobbius",
+      "prenom": "Bob",
+      "email": "bobbius@bob.bob",
+      "motDePasse": "132346567989a",
+      "adresse": "34 rue des fleurs, 27500 PONT AUDEMER",
+      "phoneNumber": "0606060603",
+      "interets": [
+        "soins",
+        "epilations"
+      ],
+      "role": "Utilisateur",
+      "fidelite": 0,
+      "id": "467037b2-a6ae-4d16-bea7-afeaecc2db18"
+    }
+  ]
+}

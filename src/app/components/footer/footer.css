@@ -1,0 +1,50 @@
+footer {
+    display: flex;
+    flex-direction: row;
+
+    background-color: rgb(199, 73, 136);
+    color: rgb(239, 239, 239);
+    width: 100%;
+    min-height: 50px;
+    text-align: center;
+}
+
+.reseaux_sociaux, .mentions_legales {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reseaux_sociaux {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+a {
+    color: rgb(239, 239, 239);
+    margin: 10px 15px;
+}
+
+a:hover {
+    font-weight: bolder;
+    text-decoration: underline;
+    color: white;
+}
+
+@media (max-width: 450px) {
+    footer {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+    }
+
+    section {
+        width: 100%;
+    }
+}
+

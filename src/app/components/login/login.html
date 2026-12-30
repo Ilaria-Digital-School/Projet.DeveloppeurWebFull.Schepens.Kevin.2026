@@ -1,0 +1,44 @@
+<section>
+    <h1>Connexion</h1>
+    <form [formGroup]="loginForm" (ngSubmit)="login()">
+        <div class="connexion">
+            <label for="email">Identifiant : </label>
+            <input type="email" id="email" formControlName="email" placeholder="Adresse mail" (blur)="cdr.markForCheck()">
+            @if (loginForm.get('email')?.invalid && (loginForm.get('email')?.touched || loginForm.get('email')?.dirty)) {
+                @if (loginForm.get('email')?.errors?.['required']) {
+                    <p class="text-danger">Ce champ est obligatoire</p>
+                }
+
+                @else if (loginForm.get('email')?.errors?.['email']) {
+                    <p class="text-danger">Une adresse mail doit compléter ce champ</p>
+                }
+            }
+        </div>
+
+        <div class="connexion">
+            <label for="motDePasse">Mot de passe : </label>
+            <input type="password" id="motDePasse" formControlName="motDePasse" placeholder="Mot de passe" (blur)="cdr.markForCheck()">
+            @if (loginForm.get('motDePasse')?.invalid && (loginForm.get('motDePasse')?.touched || loginForm.get('motDePasse')?.dirty)) {
+                @if (loginForm.get('motDePasse')?.errors?.['required']) {
+                    <p class="text-danger">Ce champ est obligatoire</p>
+                }
+
+                @else if (loginForm.get('motDePasse')?.errors?.['minlength']) {
+                    <p class="text-danger">Mot de passe trop court</p>
+                }
+            }
+        </div>
+
+        @if(errorMessage()!=='') {
+            <p class="text-danger">{{errorMessage()}}</p>
+        }
+
+        <div class="account_boutons_form">
+            <button type="submit" class="account_boutons_form">Connexion</button>
+        </div>
+        <div class="account_boutons_form">
+            <a routerLink="/signup">Première connexion ? Inscrivez-vous</a><br>
+            <a href="https://gmail.com">Mot de passe oublié ?</a>
+        </div>
+    </form>
+</section>

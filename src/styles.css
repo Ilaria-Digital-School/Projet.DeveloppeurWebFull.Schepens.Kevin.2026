@@ -1,1 +1,110 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  /* Fond principal : blanc cassé très légèrement rosé (reposant, évite l'éblouissement) */
+  --couleur-fond: rgb(253, 248, 249);
+
+  /* Fond secondaire (cartes, encadrés, footer) : rose poudré très doux */
+  --couleur-fond-secondaire: rgb(246, 234, 237);
+
+  /* Couleur primaire (boutons principaux, titres importants) : rose bois profond */
+  --couleur-primaire: rgb(163, 72, 92);
+
+  /* Couleur d'accent (survol, badges, détails) : rose corail doux mais franc */
+  --couleur-accent: rgb(209, 107, 128);
+
+  /* Bordures et séparateurs : gris-rose moyen bien visible sur les fonds clairs */
+  --couleur-bordure: rgb(219, 194, 200);
+
+  /* Texte principal : prune très sombre (plus doux que le noir pur, ultra lisible) */
+  --couleur-texte: rgb(46, 31, 36);
+
+  /* Texte secondaire (sous-titres, mentions) : mauve-gris soutenu */
+  --couleur-texte-leger: rgb(107, 83, 91);
+
+  /* Texte sur bouton primaire : blanc pur */
+  --couleur-texte-inverse: rgb(255, 255, 255);
+
+  
+}
+
+/* appliquer au sélecteur universel le box-sizing pour que les dimensions des éléments comprennent les bordures*/
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    
+}
+
+/* appliquer uniquement au body margin et padding à 0 ; ce sont des propriétés non héritées*/ 
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--couleur-fond);
+}
+
+/* Mise en forme des pages Soins, Onglerie, Épilations et Beauté*/
+
+.presentation_prestation_01, .presentation_prestation_02 {
+    /* border: 1px solid black; */
+    display: flex;
+    width: 100%;
+    margin: 20px auto;
+    background-color: var(--couleur-fond);
+}
+
+.presentation_prestation_01 img, .presentation_prestation_02 img {
+    width: 60%;
+}
+
+.presentation_prestation_01 {
+    justify-content: flex-start;
+    text-align: start;
+}
+
+.presentation_prestation_02 {
+    justify-content: flex-end;
+    text-align: end;
+}
+
+.presentation_prestation_vide, .texte_presentation_prestation {
+    width: 20%;
+    background-color: var(--couleur-fond-secondaire);
+    color: var(--couleur-texte);
+    padding: 0px 2px;
+}
+
+@media (max-width: 870px) {
+    .presentation_prestation_01 img, .presentation_prestation_02 img {
+        width: 50%;
+    }
+
+    .presentation_prestation_vide, .texte_presentation_prestation {
+        width: 25%;
+    }
+
+    .texte_presentation_prestation h1 {
+        font-size: larger;
+    }
+
+    .texte_presentation_prestation p {
+        font-size: smaller;
+    }
+}
+@media (max-width: 500px) {
+    .presentation_prestation_01 img, .presentation_prestation_02 img {
+        width: 40%;
+    }
+
+    .presentation_prestation_vide, .texte_presentation_prestation {
+        width: 30%;
+        min-width: 120px;
+    }
+
+    .texte_presentation_prestation h1 {
+        font-size: medium;
+    }
+
+    .texte_presentation_prestation p {
+        font-size: small;
+    }
+}

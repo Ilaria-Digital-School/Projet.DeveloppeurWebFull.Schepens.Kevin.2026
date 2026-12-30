@@ -1,0 +1,57 @@
+section {
+    background-color: var(--couleur-fond);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.connexion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    margin: 10px;
+}
+
+
+.account_boutons_form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.account_boutons_form button {
+    background-color: var(--couleur-primaire);
+    color: var(--couleur-texte-inverse);
+    font-size: larger;
+    font-weight: bolder;
+
+    border-radius: 10px;
+    margin: 10px 0px;
+
+    max-width: 200px;
+    width: 100%;
+
+}
+
+.account_boutons_form button:hover {
+    background-color: var(--couleur-accent);
+}
+
+.account_boutons_form a {
+    margin: 5px 0px;
+    font-size: smaller;
+    text-align: center;
+}
+

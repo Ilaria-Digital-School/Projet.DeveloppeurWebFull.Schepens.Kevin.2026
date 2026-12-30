@@ -1,0 +1,74 @@
+section {
+    background-color: var(--couleur-fond);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    width: 100%;
+    max-width: 800px;
+}
+
+fieldset {
+    margin: 10px 0px;
+}
+
+legend {
+    font-size: x-large;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    margin: 10px;
+}
+
+textarea {
+    font-family: inherit;
+    font-size: smaller;
+    resize: vertical;
+    height: 70px;
+}
+
+.interets_intro {
+    margin-bottom: 10px;
+}
+
+.interets {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 0;
+    margin-bottom: 2px;
+}
+
+.account_boutons_form {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.account_boutons_form button {
+    background-color: var(--couleur-primaire);
+    color: var(--couleur-texte-inverse);
+    font-size: larger;
+    font-weight: bolder;
+
+    border-radius: 10px;
+    margin: 10px 0px;
+
+    max-width: 200px;
+    width: 100%;
+
+}
+
+.account_boutons_form button:hover {
+    background-color: var(--couleur-accent);
+}

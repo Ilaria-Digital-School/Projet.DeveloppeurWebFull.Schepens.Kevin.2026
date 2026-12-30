@@ -1,0 +1,11 @@
+.qui_sommes_nous {
+    background-color: var(--couleur-fond-secondaire);
+}
+
+.qui_sommes_nous h2 {
+    margin-bottom: 30px;
+}
+
+.qui_sommes_nous p {
+    margin-bottom: 20px;
+}

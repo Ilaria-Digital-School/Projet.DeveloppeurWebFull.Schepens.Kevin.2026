@@ -1,0 +1,77 @@
+<!-- <p>signup works!</p> -->
+
+<section>
+    <form id="inscription_utilisateur" [formGroup]="signupForm" (ngSubmit)="signUp()">
+        <fieldset class="connexion">
+            <legend>Informations utilisateur</legend>
+            <div class="nom">
+                <label for="nom">Votre nom</label>
+                <input type="text" id="nom" formControlName="nom" name="nom" placeholder="Votre nom">
+            </div>
+            
+            <div class="prenom">
+                <label for="prenom">Votre prenom</label>
+                <input type="text" id="prenom" formControlName="prenom" name="prenom" placeholder="Votre prenom">
+            </div>
+            
+            <div class="email">
+                <label for="email">Votre adresse e-mail</label>
+                <input type="email" id="email" formControlName="email" name="email" placeholder="Votre adresse e-mail">
+            </div>
+
+            <div class="motDePasse">
+                <label for="motDePasse">Votre mot de passe</label>
+                <input type="password" id="motDePasse" formControlName="motDePasse" name="motDePasse" placeholder="Votre mot de passe">
+            </div>
+
+            <div class="confirmer_MDP">
+                <label for="motDePasse">Confirmer votre mot de passe</label>
+                <input type="password" id="confirmer_MDP" formControlName="confirmer_MDP" name="confirmer_MDP" placeholder="Votre mot de passe">
+            </div>
+        </fieldset>
+
+        <fieldset class="connexion">
+            <div class="adresse">
+                <label for="adresse">Votre adresse</label>
+                <textarea type="" id="adresse" formControlName="adresse" name="adresse" placeholder="Votre adresse" autocomplete="street-address"></textarea>
+            </div>
+            
+            <div class="phoneNumber">
+                <label for="phoneNumber">Votre numéro de téléphone</label>
+                <input type="tel" id="phoneNumber" formControlName="phoneNumber" name="phoneNumber" placeholder="Votre numéro de téléphone">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <div>
+                <label class="interets_intro">Vous êtes plutôt intéressé(e) par :</label>
+                <div class="interets">
+                    <input type="checkbox" formControlName="soins" name="soins" id="soins" value="soins">
+                    <label for="soins">Les soins</label>
+                </div>
+                <div class="interets">
+                    <input type="checkbox" formControlName="onglerie" name="onglerie" id="onglerie" value="onglerie">
+                    <label for="onglerie">La prothésie ongulaire</label>
+                </div>
+                <div class="interets">
+                    <input type="checkbox" formControlName="epilations" name="epilations" id="epilations" value="epilations">
+                    <label for="epilations">L'épilation</label>
+                </div>
+                <div class="interets">
+                    <input type="checkbox" formControlName="beaute" name="beaute" id="beaute" value="beaute">
+                    <label for="beaute">Les prestations beauté</label>
+                </div>
+            </div>
+        </fieldset>
+
+        <div class="account_boutons_form">
+            <!--    [disabled]="signupForm.invalid" permet de désactiver le bouton si le formulaire est invalide
+                    [style.background-color] ="signupForm.invalid ? 'grey' : 'blue' permettrait de changer la couleur du bouton tant qu'il est invalide
+                    [class.btn-disabled] ="signupForm.invalid" permet de modifier le style CSS du bouton à partir d'une classe btn-disabled
+            -->
+            <button type="submit" [disabled]="signupForm.invalid" [class.btn-disabled]="signupForm.invalid" >Envoyer</button>
+            <button type="reset">Réinitialiser</button>
+        </div>
+
+    </form>
+</section>
