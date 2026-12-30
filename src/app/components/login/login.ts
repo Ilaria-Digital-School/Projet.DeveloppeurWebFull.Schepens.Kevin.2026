@@ -37,7 +37,7 @@ export class Login {
           if (result.length > 0) {
             let utilisateurActuel = result[0];
             this.authService.loginAuth(utilisateurActuel);
-            if(utilisateurActuel.role === "Admin") this.router.navigate(['admin']);
+            if(utilisateurActuel.role === "Admin") this.router.navigate(['agenda']);
             else this.router.navigate(['']); 
           }
 

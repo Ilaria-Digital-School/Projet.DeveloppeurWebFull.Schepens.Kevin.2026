@@ -1,5 +1,9 @@
 .qui_sommes_nous {
-    background-color: var(--couleur-fond-secondaire);
+    background-color: var(--couleur-fond);
+}
+
+article, h1 {
+    padding-left: 5px;
 }
 
 .qui_sommes_nous h2 {

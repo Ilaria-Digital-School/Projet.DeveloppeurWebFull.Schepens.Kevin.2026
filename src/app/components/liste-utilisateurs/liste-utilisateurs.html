@@ -1,0 +1,78 @@
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th scope="col">Nom</th>
+            <th scope="col">Prénom</th>
+            <th scope="col">Adresse</th>
+            <th scope="col">Numéro de téléphone</th>
+            <th scope="col">Adresse mail</th>
+            <th scope="col">Fidélité</th>
+            <th scope="col">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        @for (utilisateur of listeUtilisateurs(); track utilisateur.id; let i=$index) {
+            <tr>
+                <td>
+                    @if(editID === utilisateur.id && brouillonUtilisateur; as brouillon) {
+                        <input type="text" [(ngModel)]="brouillon.nom">
+                    } @else {
+                        {{utilisateur.nom}}
+                    }
+                </td>
+                <td>
+                    @if(editID === utilisateur.id && brouillonUtilisateur; as brouillon) {
+                        <input type="text" [(ngModel)]="brouillon.prenom">
+                    } @else {
+                        {{utilisateur.prenom}}
+                    }
+                </td>
+                <td>
+                    @if(editID === utilisateur.id && brouillonUtilisateur; as brouillon) {
+                        <input type="text" [(ngModel)]="brouillon.adresse">
+                    } @else {
+                        {{utilisateur.adresse}}
+                    }
+                </td>
+                <td>
+                    @if(editID === utilisateur.id && brouillonUtilisateur; as brouillon) {
+                        <input type="text" [(ngModel)]="brouillon.phoneNumber">
+                    } @else {
+                        {{utilisateur.phoneNumber}}
+                    }
+                </td>
+                <td>
+                    @if(editID === utilisateur.id && brouillonUtilisateur; as brouillon) {
+                        <input type="text" [(ngModel)]="brouillon.email">
+                    } @else {
+                        {{utilisateur.email}}
+                    }
+                </td>
+                <td>
+                    @if(editID === utilisateur.id && brouillonUtilisateur; as brouillon) {
+                        <input type="text" [(ngModel)]="brouillon.fidelite">
+                    } @else {
+                        {{utilisateur.fidelite}}
+                    }
+                </td>
+                <td class="action_boutons">
+                    @if(editID === utilisateur.id && brouillonUtilisateur; as brouillon) {
+                        <i class="fa-regular fa-floppy-disk" (click)="sauvegarderEdition(brouillon)"></i>
+                        <i class="fa-solid fa-arrow-rotate-left" (click)="annulerEdition()"></i>
+                    } @else {
+                        <i class="fa-solid fa-pencil" (click)="editerUtilisateur(utilisateur)"></i>
+                        <i class="fa-regular fa-circle-xmark" (click)="supprimerUtilisateur(utilisateur)"></i>
+                    }
+                </td>
+            </tr>
+        }
+        
+        @empty {
+            <tr>
+                <td colspan="7">Aucun utilisateur à afficher</td>
+            </tr>
+        }
+
+    </tbody>
+</table>

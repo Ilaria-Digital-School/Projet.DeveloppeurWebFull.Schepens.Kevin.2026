@@ -6,7 +6,7 @@
       "email": "bobbius@bob.bob",
       "motDePasse": "132346567989a",
       "adresse": "34 rue des fleurs, 27500 PONT AUDEMER",
-      "phoneNumber": "0606060603",
+      "phoneNumber": "0606060606",
       "interets": [
         "soins",
         "epilations"
@@ -14,6 +14,23 @@
       "role": "Utilisateur",
       "fidelite": 0,
       "id": "467037b2-a6ae-4d16-bea7-afeaecc2db18"
+    },
+    {
+      "nom": "SCHEPENS",
+      "prenom": "Marion",
+      "email": "marionschepens@marion.com",
+      "motDePasse": "123654789a",
+      "adresse": "27 rue des tulipes, 27500 PONT AUDEMER",
+      "phoneNumber": "0707070707",
+      "interets": [
+        "soins",
+        "onglerie",
+        "epilations",
+        "beaute"
+      ],
+      "role": "Admin",
+      "fidelite": "2",
+      "id": "fb0e8742-68ec-44ba-a07a-e47555df1222"
     }
   ]
 }

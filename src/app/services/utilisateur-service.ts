@@ -17,4 +17,16 @@ export class UtilisateurService {
             motDePasse: loginData.motDePasse
         }});
     }
+
+    getAllUsers() {
+        return this.httpClient.get<Utilisateurs[]>(this.utilisateursURL);
+    }
+
+    sauvegarderEdition (utilisateur:Utilisateurs) {
+        return this.httpClient.put(this.utilisateursURL + "/" + utilisateur.id, utilisateur);
+    }
+
+    supprimerUtilisateur(utilisateur:Utilisateurs) {
+        return this.httpClient.delete(this.utilisateursURL + "/" + utilisateur.id);
+    }
 }

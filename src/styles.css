@@ -66,6 +66,14 @@ body {
     text-align: end;
 }
 
+.texte_presentation_prestation_01 {
+    padding-left: 5px;
+}
+
+.texte_presentation_prestation_02 {
+    padding-right: 5px;
+}
+
 .presentation_prestation_vide, .texte_presentation_prestation {
     width: 20%;
     background-color: var(--couleur-fond-secondaire);
@@ -82,11 +90,11 @@ body {
         width: 25%;
     }
 
-    .texte_presentation_prestation h1 {
+    .texte_presentation_prestation_01 h1, .texte_presentation_prestation_02 h1 {
         font-size: larger;
     }
 
-    .texte_presentation_prestation p {
+    .texte_presentation_prestation_01 p, .texte_presentation_prestation_02 p {
         font-size: smaller;
     }
 }
@@ -100,11 +108,11 @@ body {
         min-width: 120px;
     }
 
-    .texte_presentation_prestation h1 {
+    .texte_presentation_prestation_01 h1, .texte_presentation_prestation_02 h1 {
         font-size: medium;
     }
 
-    .texte_presentation_prestation p {
+    .texte_presentation_prestation_01 p, .texte_presentation_prestation_02 p {
         font-size: small;
     }
 }

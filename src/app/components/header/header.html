@@ -11,6 +11,7 @@
             <a routerLink="/beaute">Beauté</a>
             <a routerLink="/rdv">Prendre RDV</a>
             <a routerLink="/about">À propos</a>
+            <a routerLink="/contact">Contactez-nous</a>
         </nav>
         <div class="profil_management">
             @if(!utilisateurActuel()) {
@@ -18,9 +19,20 @@
             <a routerLink="/signup">S'inscrire</a>
             }
 
+            @else if (utilisateurActuel()?.role === "Admin") {
+                <p class="welcome_user">Boujour, {{utilisateurActuel()?.prenom}}</p>
+                <button type="button" (click)="logOut()">Déconnexion</button>
+                <button class="btn-solid theme-primary" type="button" data-bs-toggle="menu" aria-expanded="false">Admin</button>
+                <div class="menu">
+                    <a class="menu-item" routerLink="/liste-utilisateurs">Liste utilisateurs</a>
+                    <a class="menu-item" href="#">Liste prestations</a>
+                    <a class="menu-item" routerLink="/agenda">Consulter l'agenda</a>
+                </div>
+            }
+
             @else {
                 <p>Boujour, {{utilisateurActuel()?.prenom}}</p>
-                <button type="button" (click)="logOut()">Déconnexion</button>
+                <a routerLink="/login" (click)="logOut()">Déconnexion</a>
             }
         </div>
     </section>

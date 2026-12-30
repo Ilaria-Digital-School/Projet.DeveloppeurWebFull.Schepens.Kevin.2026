@@ -1,5 +1,17 @@
-import { CanActivateFn } from '@angular/router';
+import { inject } from '@angular/core';
+import { CanActivateFn, Router } from '@angular/router';
+import { AuthService } from '../services/auth-service';
 
 export const authGuard: CanActivateFn = (route, state) => {
-  return true;
+  
+  const router = inject(Router);
+  const authService = inject(AuthService);
+
+  const utilisateur = authService.utilisateurActuel();
+
+  if(utilisateur?.role === "Admin") return true;
+  else {
+    router.navigate(['/']);
+    return false;
+  }
 };
